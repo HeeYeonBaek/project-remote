@@ -1,3 +1,7 @@
 * { box-sizing: border-box }
 body { color: #121212; }
+<<<<<<< HEAD
 p { margin: 0; }
+=======
+h1 { font-weight: 400; }
+>>>>>>> 454ec6981b3e17bd5a4611139f2017914f80978c
